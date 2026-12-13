@@ -1,0 +1,15 @@
+{
+	"type": "Duct",
+	"name": "霜石传送管",
+	"health": 80,
+	"researchCost": [
+  		"霜石/15"
+	],
+	"requirements": [
+		"霜石/2"
+	],
+	"bridgeReplacement": "霜石管道桥",
+	"junctionReplacement":"霜石交叉口",
+	"research": "始发",
+	"speed": 7.5
+}

@@ -1,0 +1,12 @@
+{
+	"name": "凝液",
+	"alwaysUnlocked": false,
+	"color": "5275A8FF",
+	"effect": "freezing",
+	"flammability": 0,
+	"temperature": 0,
+	"heatCapacity": 0,
+	"viscosity": 0,
+	"explosiveness": 0,
+	"research": "霜石"
+}

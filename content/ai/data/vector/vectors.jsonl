@@ -1,0 +1,245 @@
+{"id":"rdf11bc5f71b045c2","text":"寒岩山.获得霜石 = This mineral is called Froststone, and it is a basic mineral in Ai Sai. Most buildings require Froststone for construction,  try to get some.","label":"","kind":"corpus","source":"locale","pos":0,"hash":458648568}
+{"id":"rdec4161d6a822663","text":"寒岩山.建造气压钻 = Try building a Pneumatic Drill.","label":"","kind":"corpus","source":"locale","pos":1,"hash":1590478073}
+{"id":"r33925f046b04af8b","text":"寒岩山.建造墙 = Build Large Froststone Wallsb to defend against enemy attacks.","label":"","kind":"corpus","source":"locale","pos":2,"hash":3389917333}
+{"id":"r1c88396c87164e02","text":"block.破晓-成就.name = Achievement","label":"","kind":"corpus","source":"locale","pos":3,"hash":1333924032}
+{"id":"r4aa022554b5a56","text":"block.破晓-成就.description = Keep track of every achievement you make.","label":"","kind":"corpus","source":"locale","pos":4,"hash":2694084500}
+{"id":"rc82d70261959bbaa","text":"block.破晓-梦开始的地方.name = Where Dreams Begin","label":"","kind":"corpus","source":"locale","pos":5,"hash":4184942196}
+{"id":"r799ab036f809f812","text":"block.破晓-梦开始的地方.description = Landing in the Cold Rock Mountain sector.","label":"","kind":"corpus","source":"locale","pos":6,"hash":2745580096}
+{"id":"rf1d70c3af6e1a884","text":"block.破晓-新矿物.name = New mineral","label":"","kind":"corpus","source":"locale","pos":7,"hash":1889090598}
+{"id":"ra2ab8fb21d29e069","text":"block.破晓-新矿物.description = Mining Froststone minerals.","label":"","kind":"corpus","source":"locale","pos":8,"hash":987483419}
+{"id":"r2a5a0fe505189081","text":"block.破晓-霜石墙.name = Froststone Wall","label":"","kind":"corpus","source":"locale","pos":9,"hash":3735054687}
+{"id":"r98463fa88d1d5715","text":"block.破晓-霜石墙.description = Protects structures from enemy projectiles.","label":"","kind":"corpus","source":"locale","pos":10,"hash":4291299803}
+{"id":"rb351a429a8951c3c","text":"block.破晓-大型霜石墙.name = Large Froststone Wall","label":"","kind":"corpus","source":"locale","pos":11,"hash":649108974}
+{"id":"rfa7fbbaf21162d3","text":"block.破晓-大型霜石墙.description = Protects structures from enemy projectiles.","label":"","kind":"corpus","source":"locale","pos":12,"hash":994930001}
+{"id":"r3a05ea298fb3e022","text":"block.破晓-废钢墙.name = Scrap Metal Wall","label":"","kind":"corpus","source":"locale","pos":13,"hash":1247031604}
+{"id":"rb62a1d498f1fbac9","text":"block.破晓-废钢墙.description = Protects structures from enemy projectiles.","label":"","kind":"corpus","source":"locale","pos":14,"hash":3738036707}
+{"id":"r37204db478cdbe21","text":"block.破晓-大型废钢墙.name = Large Scrap Metal Wall","label":"","kind":"corpus","source":"locale","pos":15,"hash":2321980983}
+{"id":"rb180050d3fb06fbb","text":"block.破晓-大型废钢墙.description = Protects structures from enemy projectiles.","label":"","kind":"corpus","source":"locale","pos":16,"hash":4165650709}
+{"id":"r14bc476d8c92cfb7","text":"block.破晓-铬墙.name = Chrome wall","label":"","kind":"corpus","source":"locale","pos":17,"hash":3156527557}
+{"id":"r31918cd6fec7b11a","text":"block.破晓-铬墙.description = Protects structures from enemy projectiles.","label":"","kind":"corpus","source":"locale","pos":18,"hash":1737643252}
+{"id":"rbff890651a084e6a","text":"block.破晓-大型铬墙.name = Large Chrome wall","label":"","kind":"corpus","source":"locale","pos":19,"hash":4168939684}
+{"id":"r2eab9d9b32e4c040","text":"block.破晓-大型铬墙.description = Protects structures from enemy projectiles.","label":"","kind":"corpus","source":"locale","pos":20,"hash":371125050}
+{"id":"r70c34e25933225b4","text":"block.破晓-陆军制造厂.name = Ground Factory","label":"","kind":"corpus","source":"locale","pos":21,"hash":3445317014}
+{"id":"re707c2c9a7374307","text":"block.破晓-陆军制造厂.description = Produces ground units. Output units can be used directly, or moved into reconstructors for upgrading.","label":"","kind":"corpus","source":"locale","pos":22,"hash":4065087749}
+{"id":"r26371a45c0b1c7d","text":"block.破晓-空军制造厂.name = Air Factory","label":"","kind":"corpus","source":"locale","pos":23,"hash":1051221403}
+{"id":"r48cac9a4133b3842","text":"block.破晓-空军制造厂.description = Produces air units. Output units can be used directly, or moved into reconstructors for upgrading.","label":"","kind":"corpus","source":"locale","pos":24,"hash":3123046444}
+{"id":"r616cc1cb93fc4f1c","text":"block.破晓-海军制造厂.name = Naval Factory","label":"","kind":"corpus","source":"locale","pos":25,"hash":1015328042}
+{"id":"r765eb35aa3a0d193","text":"block.破晓-海军制造厂.description = Produces naval units. Output units can be used directly, or moved into reconstructors for upgrading.","label":"","kind":"corpus","source":"locale","pos":26,"hash":3858642973}
+{"id":"ra8ca99b878016096","text":"block.破晓-T2单位重构厂.name = Second Tier Unit Reconstructor Factory","label":"","kind":"corpus","source":"locale","pos":27,"hash":3398977212}
+{"id":"r4fe501622b48717e","text":"block.破晓-T2单位重构厂.description = Upgrade the input unit to Second Tier.","label":"","kind":"corpus","source":"locale","pos":28,"hash":3063125296}
+{"id":"ra5188ae9ddfa6db3","text":"block.破晓-激光点.name = Laser Point","label":"","kind":"corpus","source":"locale","pos":29,"hash":749268893}
+{"id":"r508161df0c0d8f14","text":"block.破晓-激光点.description = Can transmit electricity.","label":"","kind":"corpus","source":"locale","pos":30,"hash":2517716034}
+{"id":"r13b9231c5ef30de5","text":"block.破晓-激光塔.name = Laser Tower","label":"","kind":"corpus","source":"locale","pos":31,"hash":1671024611}
+{"id":"rf104b4582f9c82d4","text":"block.破晓-激光塔.description = Can transmit electricity, with a larger range.","label":"","kind":"corpus","source":"locale","pos":32,"hash":2512383810}
+{"id":"r5dd2b12bad9ef5a1","text":"block.破晓-光棱电力板.name = Photon Prism Power Board","label":"","kind":"corpus","source":"locale","pos":33,"hash":1295212523}
+{"id":"ra6f6e0f011a23a12","text":"block.破晓-光棱电力板.description = Generate electricity using solar power.","label":"","kind":"corpus","source":"locale","pos":34,"hash":767199084}
+{"id":"raab4bc5c7635cecb","text":"block.破晓-废磁发电站.name = Magnetic Power Plant","label":"","kind":"corpus","source":"locale","pos":35,"hash":1150883441}
+{"id":"rd762d3e56b6c190","text":"block.破晓-废磁发电站.description = Generating electricity by burning Scrap Iron.","label":"","kind":"corpus","source":"locale","pos":36,"hash":4113975818}
+{"id":"rc4f5f849481c3260","text":"block.破晓-凝液转能站.name = Condensed Liquid Energy Station","label":"","kind":"corpus","source":"locale","pos":37,"hash":3122051318}
+{"id":"rd041883568f192b0","text":"block.破晓-凝液转能站.description = Generate electricity through distilled Condensed liquid.","label":"","kind":"corpus","source":"locale","pos":38,"hash":849558410}
+{"id":"r67963dfd52d954b3","text":"block.破晓-修复节点.name = Repair Node","label":"","kind":"corpus","source":"locale","pos":39,"hash":925797921}
+{"id":"r795af55da3da2c6","text":"block.破晓-修复节点.description = Input electricity to sustainably repair buildings.","label":"","kind":"corpus","source":"locale","pos":40,"hash":2594757880}
+{"id":"r5e7e989b8da2d188","text":"block.破晓-单位维修节点.name = Unit Maintenance Node","label":"","kind":"corpus","source":"locale","pos":41,"hash":2210258086}
+{"id":"rf2509aa5fe7d6460","text":"block.破晓-单位维修节点.description = Enter the power continuous repair unit.","label":"","kind":"corpus","source":"locale","pos":42,"hash":2441747234}
+{"id":"r8e96238a53552f7c","text":"block.破晓-始发.name = Departure","label":"","kind":"corpus","source":"locale","pos":43,"hash":582038626}
+{"id":"r3feacc84e3b65641","text":"block.破晓-始发.description = A super frost-resistant core that can run in cold environments.","label":"","kind":"corpus","source":"locale","pos":44,"hash":2205461431}
+{"id":"re7623a52a704bd8b","text":"block.破晓-增生.name = Proliferation","label":"","kind":"corpus","source":"locale","pos":45,"hash":1733652321}
+{"id":"rd37913a54248468","text":"block.破晓-增生.description = The upgraded core has improved both its health and capacity.","label":"","kind":"corpus","source":"locale","pos":46,"hash":90109106}
+{"id":"rbae20a8680fa232","text":"block.破晓-跳跃.name = Jump","label":"","kind":"corpus","source":"locale","pos":47,"hash":176776564}
+{"id":"re28ffaf9262fd09","text":"block.破晓-跳跃.description = Shoot bullets at the enemy.","label":"","kind":"corpus","source":"locale","pos":48,"hash":4104217151}
+{"id":"r21b89033bf7a120b","text":"block.破晓-折射.name = Refraction","label":"","kind":"corpus","source":"locale","pos":49,"hash":3282621717}
+{"id":"rb0ddfc829d570783","text":"block.破晓-折射.description = Shoot bullets at the enemy.","label":"","kind":"corpus","source":"locale","pos":50,"hash":572463001}
+{"id":"r592a7e55051598b3","text":"block.破晓-击退.name = Repel","label":"","kind":"corpus","source":"locale","pos":51,"hash":3283431377}
+{"id":"rcc765fca1264e58","text":"block.破晓-击退.description = Shoot a fan-shaped spread of bullets at the enemy.","label":"","kind":"corpus","source":"locale","pos":52,"hash":3944861430}
+{"id":"r4d0ed5ee04ad3d31","text":"block.破晓-废钢炼制厂.name = Scrap Metal Smelting Plant","label":"","kind":"corpus","source":"locale","pos":53,"hash":514987403}
+{"id":"r3e33f93ff00a1d37","text":"block.破晓-废钢炼制厂.description = Melting Scrap Iron into Scrap Metal.","label":"","kind":"corpus","source":"locale","pos":54,"hash":1964358153}
+{"id":"r7945a3290fb685ad","text":"block.破晓-霜石传送管.name = Froststone Teleport Tube","label":"","kind":"corpus","source":"locale","pos":55,"hash":900304223}
+{"id":"raecd52ace086dfaa","text":"block.破晓-霜石传送管.description = Transport items forward.","label":"","kind":"corpus","source":"locale","pos":56,"hash":1779816588}
+{"id":"rdb26447e73774e91","text":"block.破晓-霜石交叉口.name = Froststone Intersection","label":"","kind":"corpus","source":"locale","pos":57,"hash":2508718335}
+{"id":"r647384561e955a80","text":"block.破晓-霜石交叉口.description = The bridge of the cross conveyor belt.","label":"","kind":"corpus","source":"locale","pos":58,"hash":268656502}
+{"id":"r757dad3d7706a6f2","text":"block.破晓-霜石分流器.name = Froststone Diverter","label":"","kind":"corpus","source":"locale","pos":59,"hash":3880013776}
+{"id":"rb7613011df68864b","text":"block.破晓-霜石分流器.description = Split the items on a conveyor belt evenly into three other directions.","label":"","kind":"corpus","source":"locale","pos":60,"hash":1365757437}
+{"id":"r53126a8a49911504","text":"block.破晓-霜石管道桥.name = Froststone Pipeline Bridge","label":"","kind":"corpus","source":"locale","pos":61,"hash":987982018}
+{"id":"rd240bc60d472c7de","text":"block.破晓-霜石管道桥.description = Transport items forward, can cross terrain.","label":"","kind":"corpus","source":"locale","pos":62,"hash":3777227968}
+{"id":"r4a9cbda7296a742b","text":"block.破晓-霜石电力桥.name = Froststone Power Bridge","label":"","kind":"corpus","source":"locale","pos":63,"hash":2263975145}
+{"id":"r775fd5ba76209556","text":"block.破晓-霜石电力桥.description = Transport items forward, can cross terrain, Needs power.","label":"","kind":"corpus","source":"locale","pos":64,"hash":2462614632}
+{"id":"r1c821adf6b32ddb0","text":"block.破晓-气压泵.name = Pneumatic Pump","label":"","kind":"corpus","source":"locale","pos":65,"hash":3386612646}
+{"id":"rfa7752d8099e712f","text":"block.破晓-气压泵.description = Sucking up liquid using air pressure.","label":"","kind":"corpus","source":"locale","pos":66,"hash":4241560161}
+{"id":"r160e464506c278b6","text":"block.破晓-液体导管.name = Liquid Conduit","label":"","kind":"corpus","source":"locale","pos":67,"hash":2880470800}
+{"id":"r28a1b223f976e495","text":"block.破晓-液体导管.description = Transport liquid forward.","label":"","kind":"corpus","source":"locale","pos":68,"hash":1982502443}
+{"id":"r274a4b1194bcdc91","text":"block.破晓-气压钻.name = Pneumatic Drill","label":"","kind":"corpus","source":"locale","pos":69,"hash":2158792439}
+{"id":"r71bb2812c9c86d3","text":"block.破晓-气压钻.description = Mining minerals using air pressure.","label":"","kind":"corpus","source":"locale","pos":70,"hash":2606734565}
+{"id":"rf5cadd2d310c4953","text":"block.破晓-冲击钻.name = Impact Drill","label":"","kind":"corpus","source":"locale","pos":71,"hash":3406877309}
+{"id":"rde625963820d2b2e","text":"block.破晓-冲击钻.description = An improved version of the Pneumatic Drill, eliminating pneumatic excavation, replaced by electric power and cooling with Condensed liquid.","label":"","kind":"corpus","source":"locale","pos":72,"hash":2769408}
+{"id":"r907ac7114fa5097a","text":"item.破晓-霜石.name = Froststone","label":"","kind":"corpus","source":"locale","pos":73,"hash":3081216532}
+{"id":"r1fea0dd5b8018841","text":"item.破晓-霜石.description = A mineral that exists in extreme cold, it is the basic mineral of Ai Sai.","label":"","kind":"corpus","source":"locale","pos":74,"hash":3632829603}
+{"id":"rd2c08b799bb11681","text":"item.破晓-废铁.name = Scrap Iron","label":"","kind":"corpus","source":"locale","pos":75,"hash":223545043}
+{"id":"r8bf8a63aa17f38f8","text":"item.破晓-废铁.description = A kind of ore around the spaceship wreckage.","label":"","kind":"corpus","source":"locale","pos":76,"hash":981642490}
+{"id":"r1f1a1ca6bc4abd2d","text":"item.破晓-废钢.name = Scrap Metal","label":"","kind":"corpus","source":"locale","pos":77,"hash":3539399411}
+{"id":"r901c8ceb8026e7b2","text":"item.破晓-废钢.description = The product after Scrap Iron melts.","label":"","kind":"corpus","source":"locale","pos":78,"hash":3872014384}
+{"id":"r3647346dc7708b66","text":"item.破晓-铬.name = Chrome","label":"","kind":"corpus","source":"locale","pos":79,"hash":3812741704}
+{"id":"rb54593ff6f1e5e4b","text":"item.破晓-铬.description = Minerals formed by the squeezing of the Ai Sai.","label":"","kind":"corpus","source":"locale","pos":80,"hash":2356377161}
+{"id":"rf59bd64f75a5c50f","text":"liquid.破晓-凝液.name = Condensed liquid","label":"","kind":"corpus","source":"locale","pos":81,"hash":320444053}
+{"id":"r64ea92c90fc1998a","text":"liquid.破晓-凝液.description = Liquid seeping out from cracks in the ground.","label":"","kind":"corpus","source":"locale","pos":82,"hash":1372003960}
+{"id":"r36787ab6adb7e1b5","text":"sector.破晓-寒岩山.name = Cold Rock Mountain","label":"","kind":"corpus","source":"locale","pos":83,"hash":847209023}
+{"id":"rd0881c775b367de0","text":"sector.破晓-寒岩山.description = We landed in this hidden valley, But the enemies on this planet have also discovered us, they set up an outpost at our landing site in advance.\\n\\nGather Froststones and study units to attack the enemy outpost.\\n\\nKeep moving forward after the occupation.","label":"","kind":"corpus","source":"locale","pos":84,"hash":2843684794}
+{"id":"r68000cf4a51131ce","text":"sector.破晓-寒山河谷.name = Cold Mountain Valley","label":"","kind":"corpus","source":"locale","pos":85,"hash":731172028}
+{"id":"rfeeab872c941d1d8","text":"sector.破晓-寒山河谷.description = A medium-sized outpost not far from the base, this outpost is more extensive.\\nWe found quite a few abandoned ruins in the area, and within the ruins, we discovered a new mineral.\\n\\nBefore the enemy reinforcements arrive, dig up Scrap Iron and develop stronger units and defenses to attack the enemy base.\\n\\n[red]Danger warning: There are special turrets inside the ene","label":"","kind":"corpus","source":"locale","pos":86,"hash":2550544559}
+{"id":"r3ca03f1b1082a8","text":"sector.破晓-7域军事平台.name = 7-Domain Military Platform","label":"","kind":"corpus","source":"locale","pos":87,"hash":1500467994}
+{"id":"raafb0f5a1a646270","text":"sector.破晓-7域军事平台.description = In a small base out in the wasteland, the enemy almost has the latest turrets.\\nThere are unit factories deployed in the base, and the ground units advantage is minimal, so we chose to take down this base with the air units.\\n\\nBuild magnetic units to attack the turret blind spot.","label":"","kind":"corpus","source":"locale","pos":88,"hash":741747710}
+{"id":"r221c368cac7d344e","text":"sector.破晓-碎岩裂谷.name = Shattered Rock Gorge","label":"","kind":"corpus","source":"locale","pos":89,"hash":717725268}
+{"id":"r63e1a7df1eedbf0d","text":"sector.破晓-碎岩裂谷.description = We found some new minerals in a shattered canyon, but the enemy find to us first.\\nThe enemy sent out some small troops to attack.\\n\\nMine chrome, research turrets, and defend against enemy attacks.","label":"","kind":"corpus","source":"locale","pos":90,"hash":2420524003}
+{"id":"r9f737ef3e36d7a92","text":"sector.破晓-凝液湖.name = Condensed liquid Lake","label":"","kind":"corpus","source":"locale","pos":91,"hash":2566531084}
+{"id":"raf2df1e173937218","text":"sector.破晓-凝液湖.description = A small base in the middle of an icy lake. \\n\\nThis lake was formed when the enemy was mining Chrome and the Condensed liquid leaked up from underground. \\nSince the enemy didn’t have time to rebuild their base, they had to set up a temporary one. \\n\\nStudy new buildings and produce naval units to attack them, taking control of this place to make it easier to gather mor","label":"","kind":"corpus","source":"locale","pos":92,"hash":1653381034}
+{"id":"r1482cb46edabfe87","text":"unit.破晓-原点.name = Origin","label":"","kind":"corpus","source":"locale","pos":93,"hash":3332510245}
+{"id":"ra299b6eb6971df6e","text":"unit.破晓-原点.description = The initial core machine, capable of defending the core.","label":"","kind":"corpus","source":"locale","pos":94,"hash":3270408812}
+{"id":"r2624f5edb9389126","text":"unit.破晓-坦1.name = Impact","label":"","kind":"corpus","source":"locale","pos":95,"hash":384480796}
+{"id":"rf823e7b573972851","text":"unit.破晓-坦1.description = Move quickly and fire shells to damage the enemy.","label":"","kind":"corpus","source":"locale","pos":96,"hash":1689799411}
+{"id":"r848995a1762ce693","text":"unit.破晓-坦2.name = Advanced","label":"","kind":"corpus","source":"locale","pos":97,"hash":1777273217}
+{"id":"rbd6ee40434330739","text":"unit.破晓-坦2.description = Firing explosive shells deals damage to the enemy.","label":"","kind":"corpus","source":"locale","pos":98,"hash":731815055}
+{"id":"rfc6f5ba0b42e16c","text":"unit.破晓-爬1.name = Cliff","label":"","kind":"corpus","source":"locale","pos":99,"hash":1618970082}
+{"id":"r739a21f11a6a8840","text":"unit.破晓-爬1.description = Shoot oval-shaped flames at the enemy.","label":"","kind":"corpus","source":"locale","pos":100,"hash":2157778146}
+{"id":"r59698b11fe931524","text":"unit.破晓-爬2.name = Flyingeaves","label":"","kind":"corpus","source":"locale","pos":101,"hash":3642146526}
+{"id":"r7e470dde21e25c9b","text":"unit.破晓-爬2.description = Shoot oval-shaped flames at the enemy.","label":"","kind":"corpus","source":"locale","pos":102,"hash":3616807373}
+{"id":"r26c745a3dc348a8e","text":"unit.破晓-空1.name = Magnetic","label":"","kind":"corpus","source":"locale","pos":103,"hash":3764761212}
+{"id":"r3d52e4bae35c4c3","text":"unit.破晓-空1.description = Shoot bullets at the enemy.","label":"","kind":"corpus","source":"locale","pos":104,"hash":1572312509}
+{"id":"r78397441b1e1b46f","text":"unit.破晓-空2.name = Floating","label":"","kind":"corpus","source":"locale","pos":105,"hash":2548041793}
+{"id":"r798de43cc905198a","text":"unit.破晓-空2.description = Shoot high-frequency circular bullets at the enemy.","label":"","kind":"corpus","source":"locale","pos":106,"hash":2536206304}
+{"id":"re62d2a55e273ae8c","text":"unit.破晓-海1.name = Burnear","label":"","kind":"corpus","source":"locale","pos":107,"hash":2653522842}
+{"id":"rd961fec720f8a071","text":"unit.破晓-海1.description = Shoot fire missile at the enemy.","label":"","kind":"corpus","source":"locale","pos":108,"hash":3514891567}
+{"id":"r6a014aad073a4e25","text":"unit.破晓-海2.name = Incineration","label":"","kind":"corpus","source":"locale","pos":109,"hash":4053294071}
+{"id":"rca19dfca384ad012","text":"unit.破晓-海2.description = Shoot fire missile at the enemy.","label":"","kind":"corpus","source":"locale","pos":110,"hash":3177493616}
+{"id":"r495414067abb0879","text":"寒岩山.获得霜石 = 这种矿物叫霜石，是埃塞的基础矿物，大部分的建筑都需要霜石进行构造，尝试获取它。","label":"","kind":"corpus","source":"locale","pos":111,"hash":4075262151}
+{"id":"ra1abe82236811868","text":"寒岩山.建造气压钻 = 尝试建造气压钻。","label":"","kind":"corpus","source":"locale","pos":112,"hash":779763638}
+{"id":"r34a2bf43f69f7e6a","text":"寒岩山.建造墙 = 建造大型霜石墙以防御敌方的进攻。","label":"","kind":"corpus","source":"locale","pos":113,"hash":3977211584}
+{"id":"r40f6f3c1ef1c5e0c","text":"block.破晓-成就.name = 成就","label":"","kind":"corpus","source":"locale","pos":114,"hash":4121462514}
+{"id":"r15ac078b7517fe95","text":"block.破晓-成就.description = 记录你每一次的成果。","label":"","kind":"corpus","source":"locale","pos":115,"hash":1332414515}
+{"id":"r97939dc28122d008","text":"block.破晓-梦开始的地方.name = 梦开始的地方","label":"","kind":"corpus","source":"locale","pos":116,"hash":1349889782}
+{"id":"rfa962d27ed0b3274","text":"block.破晓-梦开始的地方.description = 着陆寒岩山区块。","label":"","kind":"corpus","source":"locale","pos":117,"hash":1043064802}
+{"id":"r5573f1cb3b187384","text":"block.破晓-新矿物.name = 新矿物","label":"","kind":"corpus","source":"locale","pos":118,"hash":1248928298}
+{"id":"rf8287327b17f629e","text":"block.破晓-新矿物.description = 挖掘霜石矿物。","label":"","kind":"corpus","source":"locale","pos":119,"hash":191909108}
+{"id":"r2cce6f6540ae840c","text":"block.破晓-霜石墙.name = 霜石墙","label":"","kind":"corpus","source":"locale","pos":120,"hash":1968477538}
+{"id":"rd1784eb3bb172e99","text":"block.破晓-霜石墙.description = 保护己方建筑，挡下敌方炮弹。","label":"","kind":"corpus","source":"locale","pos":121,"hash":1897285063}
+{"id":"r12950dfc9e36d3b0","text":"block.破晓-大型霜石墙.name = 大型霜石墙","label":"","kind":"corpus","source":"locale","pos":122,"hash":2852150334}
+{"id":"re7acf5a6139213ff","text":"block.破晓-大型霜石墙.description = 保护己方建筑，挡下敌方炮弹。","label":"","kind":"corpus","source":"locale","pos":123,"hash":2164570677}
+{"id":"r32befd693de53f8","text":"block.破晓-废钢墙.name = 废钢墙","label":"","kind":"corpus","source":"locale","pos":124,"hash":2438595190}
+{"id":"r505bffcb8117b24d","text":"block.破晓-废钢墙.description = 保护己方建筑，挡下敌方炮弹。","label":"","kind":"corpus","source":"locale","pos":125,"hash":2160179135}
+{"id":"r5d5c64f0a9ca9cc0","text":"block.破晓-大型废钢墙.name = 大型废钢墙","label":"","kind":"corpus","source":"locale","pos":126,"hash":1759333046}
+{"id":"r100b62a75eed2ad7","text":"block.破晓-大型废钢墙.description = 保护己方建筑，挡下敌方炮弹。","label":"","kind":"corpus","source":"locale","pos":127,"hash":1641842313}
+{"id":"r99f639fd86be1ce4","text":"block.破晓-铬墙.name = 铬墙","label":"","kind":"corpus","source":"locale","pos":128,"hash":2971120506}
+{"id":"r40c8bf2ded62bfa4","text":"block.破晓-铬墙.description = 保护己方建筑，挡下敌方炮弹。","label":"","kind":"corpus","source":"locale","pos":129,"hash":3920175238}
+{"id":"rc1a4ad357818140","text":"block.破晓-大型铬墙.name = 大型铬墙","label":"","kind":"corpus","source":"locale","pos":130,"hash":1229264806}
+{"id":"r1510416dc95968e2","text":"block.破晓-大型铬墙.description = 保护己方建筑，挡下敌方炮弹。","label":"","kind":"corpus","source":"locale","pos":131,"hash":3716258052}
+{"id":"rffc7c7c986fce6a6","text":"block.破晓-陆军制造厂.name = 陆军制造厂","label":"","kind":"corpus","source":"locale","pos":132,"hash":552655652}
+{"id":"r21a70cc3966ba83f","text":"block.破晓-陆军制造厂.description = 生产陆军单位。产出的单位可以直接投入战场，也可以送入重构工厂进行升级。","label":"","kind":"corpus","source":"locale","pos":133,"hash":3678406637}
+{"id":"r581300e07f152d86","text":"block.破晓-空军制造厂.name = 空军制造厂","label":"","kind":"corpus","source":"locale","pos":134,"hash":1074311764}
+{"id":"r3a51cc94f8d63647","text":"block.破晓-空军制造厂.description = 生产空军单位。产出的单位可以直接投入战场，也可以送入重构工厂进行升级。","label":"","kind":"corpus","source":"locale","pos":135,"hash":1151926053}
+{"id":"r5f19b177e3725480","text":"block.破晓-海军制造厂.name = 海军制造厂","label":"","kind":"corpus","source":"locale","pos":136,"hash":3987043766}
+{"id":"rba91058a79008643","text":"block.破晓-海军制造厂.description = 生产海军单位。产出的单位可以直接投入战场，也可以送入重构工厂进行升级。","label":"","kind":"corpus","source":"locale","pos":137,"hash":2904629537}
+{"id":"r6866d374e799e526","text":"block.破晓-T2单位重构厂.name = T2单位重构厂","label":"","kind":"corpus","source":"locale","pos":138,"hash":3213611540}
+{"id":"r87edef9b00d39db7","text":"block.破晓-T2单位重构厂.description = 将输入的单位升级到第二级。","label":"","kind":"corpus","source":"locale","pos":139,"hash":1002762197}
+{"id":"r784bcb557b004308","text":"block.破晓-激光点.name = 激光点","label":"","kind":"corpus","source":"locale","pos":140,"hash":4222472686}
+{"id":"r314461098d07d59c","text":"block.破晓-激光点.description = 可输送电力。","label":"","kind":"corpus","source":"locale","pos":141,"hash":1872659674}
+{"id":"r6df2faa40123f45a","text":"block.破晓-激光塔.name = 激光塔","label":"","kind":"corpus","source":"locale","pos":142,"hash":508760688}
+{"id":"rc68244492b2313c9","text":"block.破晓-激光塔.description = 可输送电力，范围更大。","label":"","kind":"corpus","source":"locale","pos":143,"hash":1442340687}
+{"id":"rea3854db79165d9a","text":"block.破晓-光棱电力板.name = 光棱电力板","label":"","kind":"corpus","source":"locale","pos":144,"hash":301666480}
+{"id":"rbdd752c793b2fefb","text":"block.破晓-光棱电力板.description = 通过太阳能产生电量。","label":"","kind":"corpus","source":"locale","pos":145,"hash":388779957}
+{"id":"r6af1ae8c97af43fa","text":"block.破晓-废磁发电站.name = 废磁发电站","label":"","kind":"corpus","source":"locale","pos":146,"hash":3059127144}
+{"id":"r709468490cd8937b","text":"block.破晓-废磁发电站.description = 通过燃烧废铁产生电力。","label":"","kind":"corpus","source":"locale","pos":147,"hash":2758083425}
+{"id":"r359adba18521857e","text":"block.破晓-凝液转能站.name = 凝液转能站","label":"","kind":"corpus","source":"locale","pos":148,"hash":4089465700}
+{"id":"re2c864a87fc4f96d","text":"block.破晓-凝液转能站.description = 通过蒸馏凝液产生电力。","label":"","kind":"corpus","source":"locale","pos":149,"hash":1131468167}
+{"id":"ra32481822bdc37dc","text":"block.破晓-修复节点.name = 修复节点","label":"","kind":"corpus","source":"locale","pos":150,"hash":1502407074}
+{"id":"rb5dc8b134b8bcb0","text":"block.破晓-修复节点.description = 输入电力可持续修复建筑。","label":"","kind":"corpus","source":"locale","pos":151,"hash":2394804426}
+{"id":"r7fc02592a9e9a4b0","text":"block.破晓-单位维修节点.name = 单位维修节点","label":"","kind":"corpus","source":"locale","pos":152,"hash":602753558}
+{"id":"r746311c7544f1abe","text":"block.破晓-单位维修节点.description = 输入电力可持续修复单位。","label":"","kind":"corpus","source":"locale","pos":153,"hash":3736467764}
+{"id":"rbbce0938d131e810","text":"block.破晓-始发.name = 始发","label":"","kind":"corpus","source":"locale","pos":154,"hash":1122095454}
+{"id":"r82386f2d02c6a979","text":"block.破晓-始发.description = 极耐寒的核心，可以在寒冷的环境下运行。","label":"","kind":"corpus","source":"locale","pos":155,"hash":3073257243}
+{"id":"r766c500b71b92560","text":"block.破晓-增生.name = 增生","label":"","kind":"corpus","source":"locale","pos":156,"hash":1527590614}
+{"id":"r5bd439b5bde5883f","text":"block.破晓-增生.description = 经改造的核心，血量和容量都得到了提升。","label":"","kind":"corpus","source":"locale","pos":157,"hash":698196609}
+{"id":"rc446fe1a8d99d18","text":"block.破晓-跳跃.name = 跳跃","label":"","kind":"corpus","source":"locale","pos":158,"hash":2689999302}
+{"id":"rf67ada22204e3138","text":"block.破晓-跳跃.description = 向敌方射出子弹。","label":"","kind":"corpus","source":"locale","pos":159,"hash":2087650898}
+{"id":"ra9a88bde5b63b18c","text":"block.破晓-折射.name = 折射","label":"","kind":"corpus","source":"locale","pos":160,"hash":4212282522}
+{"id":"rfd533543bde28932","text":"block.破晓-折射.description = 向敌方射出子弹。","label":"","kind":"corpus","source":"locale","pos":161,"hash":301363316}
+{"id":"rb12419aaa67a2fb0","text":"block.破晓-击退.name = 击退","label":"","kind":"corpus","source":"locale","pos":162,"hash":2845543622}
+{"id":"rddc49198c7d6c2e2","text":"block.破晓-击退.description = 向敌方射出扇形的子弹群。","label":"","kind":"corpus","source":"locale","pos":163,"hash":1914954968}
+{"id":"r3e461f074479b7ce","text":"block.破晓-废钢炼制厂.name = 废钢炼制厂","label":"","kind":"corpus","source":"locale","pos":164,"hash":2933244252}
+{"id":"r27966cce841996f5","text":"block.破晓-废钢炼制厂.description = 将废铁熔炼成废钢。","label":"","kind":"corpus","source":"locale","pos":165,"hash":2679119871}
+{"id":"rfb38dc8d06cbbd2e","text":"block.破晓-霜石传送管.name = 霜石传送管","label":"","kind":"corpus","source":"locale","pos":166,"hash":1610674548}
+{"id":"rc673c9d869aa72c","text":"block.破晓-霜石传送管.description = 向前方运输物品。","label":"","kind":"corpus","source":"locale","pos":167,"hash":2929008566}
+{"id":"r100d343f6221909a","text":"block.破晓-霜石交叉口.name = 霜石交叉口","label":"","kind":"corpus","source":"locale","pos":168,"hash":814257392}
+{"id":"r9460b0c758d10dc8","text":"block.破晓-霜石交叉口.description = 交叉传送带的桥梁。","label":"","kind":"corpus","source":"locale","pos":169,"hash":3819975386}
+{"id":"r1d863c7754d88da8","text":"block.破晓-霜石分流器.name = 霜石分流器","label":"","kind":"corpus","source":"locale","pos":170,"hash":774014278}
+{"id":"r369501116ef9d9bd","text":"block.破晓-霜石分流器.description = 将一条传送带上的物品平均分流到其他三个方向。","label":"","kind":"corpus","source":"locale","pos":171,"hash":2224905911}
+{"id":"r2d29e7e9b5c1b138","text":"block.破晓-霜石管道桥.name = 霜石管道桥","label":"","kind":"corpus","source":"locale","pos":172,"hash":1414382422}
+{"id":"re667e5fdbb263530","text":"block.破晓-霜石管道桥.description = 向前方运输物品，可跨越地形。","label":"","kind":"corpus","source":"locale","pos":173,"hash":460350626}
+{"id":"r160b178eccfe2978","text":"block.破晓-霜石电力桥.name = 霜石电力桥","label":"","kind":"corpus","source":"locale","pos":174,"hash":3890634822}
+{"id":"r8caab2733fa7dc21","text":"block.破晓-霜石电力桥.description = 向前方运输物品，可跨越地形，需要电力。","label":"","kind":"corpus","source":"locale","pos":175,"hash":3275679791}
+{"id":"r9488723404a50db4","text":"block.破晓-气压泵.name = 气压泵","label":"","kind":"corpus","source":"locale","pos":176,"hash":2063627122}
+{"id":"r7ffaa61c4d4b45dd","text":"block.破晓-气压泵.description = 通过大气压强以抽取液体。","label":"","kind":"corpus","source":"locale","pos":177,"hash":1804587583}
+{"id":"rfe8db7a140cf9d2c","text":"block.破晓-液体导管.name = 液体导管","label":"","kind":"corpus","source":"locale","pos":178,"hash":3113600938}
+{"id":"r12541c463dd7f34c","text":"block.破晓-液体导管.description = 向前方运输液体。","label":"","kind":"corpus","source":"locale","pos":179,"hash":802198406}
+{"id":"r37e9d6bbe1fd7c88","text":"block.破晓-气压钻.name = 气压钻","label":"","kind":"corpus","source":"locale","pos":180,"hash":1766831270}
+{"id":"r2a7f779e8b5a7fd5","text":"block.破晓-气压钻.description = 通过大气压强以挖掘矿物。","label":"","kind":"corpus","source":"locale","pos":181,"hash":1937561495}
+{"id":"r883b531832e4b75c","text":"block.破晓-冲击钻.name = 冲击钻","label":"","kind":"corpus","source":"locale","pos":182,"hash":4139211178}
+{"id":"r4a2ecf2a6dee6919","text":"block.破晓-冲击钻.description = 气压钻的改进版，废除气压挖掘，改为电力和凝液降温。","label":"","kind":"corpus","source":"locale","pos":183,"hash":23893915}
+{"id":"re6610c067436d580","text":"item.破晓-霜石.name = 霜石","label":"","kind":"corpus","source":"locale","pos":184,"hash":1069462858}
+{"id":"r612c349556db0585","text":"item.破晓-霜石.description = 一种在极度寒冷之下的矿物，是埃塞的基础矿物。","label":"","kind":"corpus","source":"locale","pos":185,"hash":1143975091}
+{"id":"rddf4594961252938","text":"item.破晓-废铁.name = 废铁","label":"","kind":"corpus","source":"locale","pos":186,"hash":2098676754}
+{"id":"r9d9d8e144838297","text":"item.破晓-废铁.description = 一种在飞船遗迹周围的矿物。","label":"","kind":"corpus","source":"locale","pos":187,"hash":3514207593}
+{"id":"ra54ca16c751052f0","text":"item.破晓-废钢.name = 废钢","label":"","kind":"corpus","source":"locale","pos":188,"hash":298611354}
+{"id":"r3d4079076f699688","text":"item.破晓-废钢.description = 废铁熔炼后的产物。","label":"","kind":"corpus","source":"locale","pos":189,"hash":546077210}
+{"id":"r5305008648a6d0b0","text":"item.破晓-铬.name = 铬","label":"","kind":"corpus","source":"locale","pos":190,"hash":699746682}
+{"id":"r82bd5f0a3c1ac027","text":"item.破晓-铬.description = 因地壳挤压而产生的矿物。","label":"","kind":"corpus","source":"locale","pos":191,"hash":1429682813}
+{"id":"r8b8380c10c4a0cdb","text":"liquid.破晓-凝液.name = 凝液","label":"","kind":"corpus","source":"locale","pos":192,"hash":1319912073}
+{"id":"rae1c09e0ffedc1a6","text":"liquid.破晓-凝液.description = 从地面中的裂孔溢出来的液体。","label":"","kind":"corpus","source":"locale","pos":193,"hash":2153006832}
+{"id":"r50be8e8673a8d9f9","text":"sector.破晓-寒岩山.name = 寒岩山","label":"","kind":"corpus","source":"locale","pos":194,"hash":485758943}
+{"id":"r13816dddf1f00588","text":"sector.破晓-寒岩山.description = 我们降落在了这片隐蔽的山谷之中，但在这个行星上的敌人也发现了我们，他们提前在我们降落的位置部署了一个前哨站。\\n\\n采集霜石研究单位以进攻敌方前哨站。\\n\\n在占领后继续前进。","label":"","kind":"corpus","source":"locale","pos":195,"hash":2670824834}
+{"id":"r1f6f3e112feba1fd","text":"sector.破晓-寒山河谷.name = 寒山河谷","label":"","kind":"corpus","source":"locale","pos":196,"hash":600827635}
+{"id":"r64a6fe9117bdd8d1","text":"sector.破晓-寒山河谷.description = 一个在基地不远处的中型前哨站，这个前哨站更加广密。\\n在区域内我们发现了不少的废弃遗迹，在遗迹中我们发现了一种新矿物。\\n\\n在敌人支援来袭之前挖掘废铁并研究出更强大的单位和防线进攻敌方基地。\\n\\n[red]危险警告：在敌方基地内有特殊炮塔，请立即在基地内保持警惕！","label":"","kind":"corpus","source":"locale","pos":197,"hash":2314137611}
+{"id":"r5517048b76928e59","text":"sector.破晓-7域军事平台.name = 7域军事平台","label":"","kind":"corpus","source":"locale","pos":198,"hash":2260031023}
+{"id":"reb79f97ed60794b8","text":"sector.破晓-7域军事平台.description = 在一片荒原之中的小型基地，敌方几乎拥有最新的炮塔。\\n在基地中有部署单位工厂，陆军的优势微乎其微，我们选择了用空军攻下这个基地。\\n\\n构建磁力单位在炮塔盲区进攻。","label":"","kind":"corpus","source":"locale","pos":199,"hash":2032512726}
+{"id":"rd8c632df56b80ee9","text":"sector.破晓-碎岩裂谷.name = 碎岩裂谷","label":"","kind":"corpus","source":"locale","pos":200,"hash":1031378623}
+{"id":"r5cf2f16a1048acb1","text":"sector.破晓-碎岩裂谷.description = 我们在一处碎裂的丘山之中发现了一些新的矿物，但敌人提前发现了我们。\\n敌人派出了一些小型的军队进行攻。\\n\\n挖掘铬矿研究炮塔并防御敌方进攻。","label":"","kind":"corpus","source":"locale","pos":201,"hash":1565492627}
+{"id":"r8e423cb690d04d9f","text":"sector.破晓-凝液湖.name = 凝液湖","label":"","kind":"corpus","source":"locale","pos":202,"hash":2358160085}
+{"id":"rc6d9c7c084d5569","text":"sector.破晓-凝液湖.description = 一个冰湖之中的小型基地。\\n\\n这片湖是敌方在开采铬资源的时候凝液从地底渗漏出来形成的。\\n因时间原因，敌方不得不以临时搭建。\\n\\n研究新的建筑并制造海军单位攻击敌方，占领这里以方便收集更多资源。","label":"","kind":"corpus","source":"locale","pos":203,"hash":184550011}
+{"id":"r6c75e1c0103d683d","text":"unit.破晓-原点.name = 原点","label":"","kind":"corpus","source":"locale","pos":204,"hash":3223636079}
+{"id":"rbe3aa89161877808","text":"unit.破晓-原点.description = 初始的核心机，能够保卫核心。","label":"","kind":"corpus","source":"locale","pos":205,"hash":1466375074}
+{"id":"r9946a3d3be1a5637","text":"unit.破晓-坦1.name = 冲击","label":"","kind":"corpus","source":"locale","pos":206,"hash":4264708949}
+{"id":"rda07ac0366ce19a6","text":"unit.破晓-坦1.description = 快速移动并发射炮弹对敌人造成伤害。","label":"","kind":"corpus","source":"locale","pos":207,"hash":1297664632}
+{"id":"r7c940b926c5663d0","text":"unit.破晓-坦2.name = 进阶","label":"","kind":"corpus","source":"locale","pos":208,"hash":1932443470}
+{"id":"r242aad2074901f8f","text":"unit.破晓-坦2.description = 发射爆炸型的炮弹对敌人造成伤害。","label":"","kind":"corpus","source":"locale","pos":209,"hash":1661661365}
+{"id":"r20564656a66286b4","text":"unit.破晓-爬1.name = 岩壁","label":"","kind":"corpus","source":"locale","pos":210,"hash":1408134770}
+{"id":"r2e291155733ba888","text":"unit.破晓-爬1.description = 向敌人射出椭圆状的火焰。","label":"","kind":"corpus","source":"locale","pos":211,"hash":1288717282}
+{"id":"r655eb153b1dcc5ad","text":"unit.破晓-爬2.name = 飞檐","label":"","kind":"corpus","source":"locale","pos":212,"hash":1016798007}
+{"id":"r78bf0774bde795f7","text":"unit.破晓-爬2.description = 向敌人射出椭圆状的火焰。","label":"","kind":"corpus","source":"locale","pos":213,"hash":4003971169}
+{"id":"r9a23828cdb68f3a8","text":"unit.破晓-空1.name = 磁力","label":"","kind":"corpus","source":"locale","pos":214,"hash":2218071390}
+{"id":"r54248be3f2d52f72","text":"unit.破晓-空1.description = 向敌方射出子弹。","label":"","kind":"corpus","source":"locale","pos":215,"hash":3714078048}
+{"id":"r1f1ab500d89ab25d","text":"unit.破晓-空2.name = 浮空","label":"","kind":"corpus","source":"locale","pos":216,"hash":717430567}
+{"id":"r43c83d85db75d2a6","text":"unit.破晓-空2.description = 向敌方射出高频的圆形子弹。","label":"","kind":"corpus","source":"locale","pos":217,"hash":1108542908}
+{"id":"r2f890a3aea282ee0","text":"unit.破晓-海1.name = 焚近","label":"","kind":"corpus","source":"locale","pos":218,"hash":1076999062}
+{"id":"r5f6f446f741b69e8","text":"unit.破晓-海1.description = 向敌方射出火焰导弹。","label":"","kind":"corpus","source":"locale","pos":219,"hash":3964250562}
+{"id":"rdbbc4f814b6bd17c","text":"unit.破晓-海2.name = 焚化","label":"","kind":"corpus","source":"locale","pos":220,"hash":3332778042}
+{"id":"re47de93b969c1183","text":"unit.破晓-海2.description = 向敌方射出火焰导弹。","label":"","kind":"corpus","source":"locale","pos":221,"hash":2742354549}
+{"id":"re92ef4b404c24bc0","text":"name: 破晓","label":"","kind":"corpus","source":"modmeta","pos":222,"hash":1980701361}
+{"id":"r93ce4f5d002d473c","text":"description: \"\\n","label":"","kind":"corpus","source":"modmeta","pos":223,"hash":4259557729}
+{"id":"r60512c469d610726","text":"[gray[]]支持语言\\n","label":"","kind":"corpus","source":"modmeta","pos":224,"hash":1848824687}
+{"id":"rc6262097f14cf127","text":"- [red[]]简体中文\\n","label":"","kind":"corpus","source":"modmeta","pos":225,"hash":3080602180}
+{"id":"r3ab8663225c0662f","text":"[gray[]] - [red[]]English\\n\\n","label":"","kind":"corpus","source":"modmeta","pos":226,"hash":117781288}
+{"id":"re64edee8ffa72451","text":"[white[]]可在GitHub和模组浏览器上下载\\n","label":"","kind":"corpus","source":"modmeta","pos":227,"hash":36889640}
+{"id":"r83e1c01225d29194","text":"致谢\\n某个t3小飞机 - 核心蓝图\\n白义F-061 - 战役地图 & 部分简介\\n","label":"","kind":"corpus","source":"modmeta","pos":228,"hash":25977647}
+{"id":"r7d37dbc14f70b8b2","text":"为了您游玩此MOD拥有更佳的体验，请使用原版Mindustry游玩(不包含MdtX、学术等辅助版本)\\n\\n","label":"","kind":"corpus","source":"modmeta","pos":229,"hash":2144388575}
+{"id":"raf798864ee84ba5d","text":"[red[]]请在游玩此MOD前开启双击采矿！\\n","label":"","kind":"corpus","source":"modmeta","pos":230,"hash":2712456522}
+{"id":"red2f5498f5765b99","text":"[red[]]Please enable Double-Tap to Mine before playing this MOD!\\n\\n","label":"","kind":"corpus","source":"modmeta","pos":231,"hash":3914575520}
+{"id":"r6c43c2a3414684fd","text":"[gray[]]若您想游玩alpha-0-2之前的版本，请前往GitHub下载后导入，在模组浏览器下会导致崩溃\\n","label":"","kind":"corpus","source":"modmeta","pos":232,"hash":2794817810}
+{"id":"ra4d0f6ad54bcff52","text":"GitHub开源链接: https://github.com/shenqixingqioule/DAWN\\n\\n","label":"","kind":"corpus","source":"modmeta","pos":233,"hash":3232723255}
+{"id":"r53d8901909e319d6","text":"更新一览\\n","label":"","kind":"corpus","source":"modmeta","pos":234,"hash":2750862915}
+{"id":"r5559eb4e10bd9312","text":"- MOD开始制作 2025.7.20\\n","label":"","kind":"corpus","source":"modmeta","pos":235,"hash":2093808921}
+{"id":"r580dcd4f921f1c7e","text":"- alpha-0-0 2026.4.25\\n","label":"","kind":"corpus","source":"modmeta","pos":236,"hash":4123780137}
+{"id":"r761d06180e3ff660","text":"- alpha-0-1 2026.5.21\\n","label":"","kind":"corpus","source":"modmeta","pos":237,"hash":1658185223}
+{"id":"r6423582ccf665d74","text":"- alpha-0-2 2026.7.24\"","label":"","kind":"corpus","source":"modmeta","pos":238,"hash":3200202929}
+{"id":"r67e9904952990c06","text":"minGameVersion: 160.7","label":"","kind":"corpus","source":"modmeta","pos":239,"hash":3630231161}
+{"id":"rbdbbd689d48fa68e","text":"author: 神奇星球了","label":"","kind":"corpus","source":"modmeta","pos":240,"hash":2840711593}
+{"id":"r4d2afeac7e9c28e7","text":"version: alpha-0-2-2","label":"","kind":"corpus","source":"modmeta","pos":241,"hash":1170250394}
+{"id":"r5a8e2c55c73dd772","text":"java: true","label":"","kind":"corpus","source":"modmeta","pos":242,"hash":2602849163}
+{"id":"r4083dbbba85b3d04","text":"main: ai.Main","label":"","kind":"corpus","source":"modmeta","pos":243,"hash":3279430675}
+{"id":"r191f860a06a83b1c","text":"repo: shenqixingqioule/DAWN","label":"","kind":"corpus","source":"modmeta","pos":244,"hash":4176876227}

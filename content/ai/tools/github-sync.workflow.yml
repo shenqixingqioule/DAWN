@@ -1,0 +1,34 @@
+name: sync-mindustry-github
+
+# 云端采集模板：不需要本地 Node.js
+# 用法：把本文件复制到仓库根目录的 .github/workflows/github-sync.yml
+# 触发：手动运行，或每周一 UTC 03:00 自动同步
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 3 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 采集 mindustry-mod 仓库与版本日志
+        run: node ai/tools/github-sync.js --token "${{ secrets.GITHUB_TOKEN }}" --releases 1000
+
+      - name: 提交快照
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add ai/data/github
+          git commit -m "chore: sync mindustry-mod repositories" || echo "no changes"
+          git push

@@ -1,0 +1,12 @@
+{
+	"type": "items",
+	"name": "铬",
+	"color": "9398B4FF",
+	"cost": 1,
+	"hardness": 3,
+	"explosiveness": 0,
+	"radioactivity": 0,
+	"charge": 0,
+	"flammability": 0,
+	"research": "霜石"
+}

@@ -1,0 +1,21 @@
+{
+  "source": "online",
+  "query": "topic:mindustry-mod fork:true",
+  "fetchedAt": 1797125963295,
+  "fetchedAtText": "2026-12-13T01:39:23.295Z",
+  "totalAvailable": 2194,
+  "collected": 2193,
+  "queries": 15,
+  "compressed": true,
+  "releases": {
+    "fetchedRepos": 54,
+    "skippedRepos": 2139,
+    "releaseCount": 1230,
+    "note": "未认证核心配额 60 次/小时；提供 GITHUB_TOKEN 可全量补齐"
+  },
+  "files": {
+    "repos": "repos.json.gz",
+    "releases": "releases.jsonl.gz",
+    "note": "repos 不含版本正文，releases 保留完整更新日志"
+  }
+}

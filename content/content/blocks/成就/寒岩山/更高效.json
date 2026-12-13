@@ -1,0 +1,14 @@
+{
+    "name": "更高效",
+	"type": "none",
+	"inEditor": false,
+	"canPlace": false,
+	"internal": true,
+	"alwaysUnlocked": false,
+	"research": {
+		"parent": "新矿物",
+		"objectives": [
+            "气压钻"
+		]
+	}
+}

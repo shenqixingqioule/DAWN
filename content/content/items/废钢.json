@@ -1,0 +1,12 @@
+{
+	"type": "items",
+	"name": "废钢",
+	"color": "4A4B53FF",
+	"cost": 1,
+	"hardness": 0,
+	"explosiveness": 0,
+	"radioactivity": 0,
+	"charge": 0,
+	"flammability": 0,
+	"research": "废铁"
+}

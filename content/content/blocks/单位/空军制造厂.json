@@ -1,0 +1,37 @@
+{
+    "type": "UnitFactory",
+    "name": "空军制造厂",
+    "size": 3,
+    "health": 2000,
+    "consumes":{
+      "power":3
+    },
+    "plans": [
+        {
+            "unit": "空1",
+            "time": 1200,
+            "requirements": [
+                "霜石/80",
+                "废钢/30"
+            ]
+        }
+    ],
+	"researchCost": [
+  		"霜石/250",
+        "废钢/60"
+	],
+    "requirements": [
+      {"item": "霜石", "amount": 50},
+      {"item": "废钢", "amount": 15}
+    ],
+    "category": "units",
+	"research": {
+		"parent": "陆军制造厂",
+		"objectives": [
+			{
+				"type": "OnSector",
+				"preset": "7域军事平台"
+			}
+		]
+	}
+}

@@ -1,0 +1,13 @@
+planet: 埃塞
+sector: 90
+research: {
+	parent: "寒山河谷"
+	objectives: [
+	    {
+			type: SectorComplete
+     		preset: "寒山河谷"
+		}
+ 	]
+}
+difficulty: 4
+alwaysUnlocked: false

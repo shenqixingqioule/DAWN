@@ -31,7 +31,7 @@
 			"name": "none",
 			"reload": 300,
 			"x": 0,
-			"shootY": 6,
+			"shootY": 8,
 			"rotate": false,
 			"top": false,
 			"recoil": 0,

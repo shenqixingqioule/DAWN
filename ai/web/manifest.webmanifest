@@ -1,0 +1,19 @@
+{
+  "name": "Mindustry 资料库",
+  "short_name": "M资源库",
+  "description": "Mindustry 物品、建筑、单位、机制与 GitHub 模组仓库检索",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

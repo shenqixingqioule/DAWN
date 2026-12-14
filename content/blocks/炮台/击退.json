@@ -114,6 +114,12 @@
 			"smokeEffect": "none"
 		}
     },
+	"drawer": {
+		"type": "DrawTurret",
+		"basePrefix": "turret-"//,
+		// "parts": [
+		// ]
+	},
 	"researchCost": [
   		"霜石/200",
 		"废钢/150",

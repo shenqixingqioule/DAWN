@@ -12,6 +12,8 @@
 	"drawMinimap": false,
 	"health": 470,
 	"armor": 0,
+	"engineOffset": 4,
+	"engineSize": 2.5,
 	"itemCapacity": 0,
 	"research": "空军制造厂",
 	"abilities": [

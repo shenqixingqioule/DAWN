@@ -12,8 +12,9 @@
 	"drawMinimap": false,
 	"health": 1040,
 	"armor": 2,
-	"engineOffset": 10,
+	"engineOffset": 12,
 	"engineSize": 2,
+	"trailLength": 6,
 	"itemCapacity": 35,
 	"research": "空1",
 	"abilities": [

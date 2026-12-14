@@ -55,6 +55,12 @@
 			"ammoMultiplier": 1
 		}
     },
+	"drawer": {
+		"type": "DrawTurret",
+		"basePrefix": "turret-"//,
+		// "parts": [
+		// ]
+	},
 	"researchCost": [
   		"霜石/140",
 		"废钢/40"

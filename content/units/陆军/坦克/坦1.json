@@ -4,6 +4,7 @@
 	"flying": false,
 	"squareShape": true,
 	"omniMovement": false,
+	"mirror": false,
 	"rotateMoveFirst": false,
 	"rotateSpeed": 3,
 	"speed": 2.4,
@@ -14,8 +15,22 @@
 	"drag": 0.08,
 	"accel": 0.1,
 	"itemCapacity": 15,
-	"faceTarget": true,
+	"faceTarget": false,
 	"research": "陆军制造厂",
+	"treadRects": [
+		{
+			"x": -42,
+			"y": -30,
+			"width": 12,
+			"height": 56
+		},
+		{
+			"x": 29,
+			"y": -30,
+			"width": 12,
+			"height": 56
+		}
+	],
 	"abilities": [
 		{
 			"type": "StatusFieldAbility",

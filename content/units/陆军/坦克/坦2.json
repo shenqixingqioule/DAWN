@@ -4,9 +4,10 @@
 	"flying": false,
 	"squareShape": true,
 	"omniMovement": false,
+	"mirror": false,
 	"rotateMoveFirst": false,
 	"rotateSpeed": 2,
-	"speed": 2.5,
+	"speed": 2,
 	"hitSize": 9.5,
 	"ammoCapacity": 300,
 	"health": 1200,
@@ -14,8 +15,22 @@
 	"drag": 0.08,
 	"accel": 0.1,
 	"itemCapacity": 40,
-	"faceTarget": true,
+	"faceTarget": false,
 	"research": "坦1",
+	"treadRects": [
+		{
+			"x": -45,
+			"y": -13,
+			"width": 18,
+			"height": 50
+		},
+		{
+			"x": 28,
+			"y": -13,
+			"width": 18,
+			"height": 50
+		}
+	],
 	"abilities": [
 		{
 			"type": "StatusFieldAbility",

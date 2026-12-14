@@ -9,10 +9,16 @@ description: "\n
 [red[]]请在游玩此MOD前开启双击采矿！\n
 [red[]]Please enable Double-Tap to Mine before playing this MOD!\n\n
 [gray[]]若您想游玩alpha-0-2之前的版本，请前往GitHub下载后导入，在模组浏览器下会导致崩溃\n
-GitHub开源链接: https://github.com/shenqixingqioule/DAWN"
+因技术原因暂不支持IOS系统\n
+GitHub开源链接: https://github.com/shenqixingqioule/DAWN\n\n
+更新一览\n
+ - MOD开始制作 2025.7.20\n
+ - alpha-0-0 2026.4.25\n
+ - alpha-0-1 2026.5.21\n
+ - alpha-0-2 2026.7.24"
 minGameVersion: 160.7
 author: 神奇星球了
-version: alpha-0-2-2
+version: alpha-0-2-3
 java: true
 main: ai.Main
 repo: shenqixingqioule/DAWN
